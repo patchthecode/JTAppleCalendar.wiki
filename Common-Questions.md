@@ -1,0 +1,16 @@
+### 1. How do i disable a Date from being tapped?
+
+It's pretty much the same as any UIView.
+You can disable a cell by setting userInteractionEnabled of the CalendarCell to true or false.
+
+`userInteractionEnabled = false`
+
+So let's say youre in the month of April, and you do not want a user to select the gray colored dates in the previous month of March or the gray colored dates in the future month of May, you can do the following.
+```swift
+// Assuming you're inside the CalendarCell.swift class in the sample app
+if cellState.belongsTo = .ThisMonth {
+   self.userInteractionEnabled = true
+} else {
+   self.userInteractionEnabled = false
+}
+```

@@ -14,3 +14,10 @@ if cellState.belongsTo = .ThisMonth {
    self.userInteractionEnabled = false
 }
 ```
+
+### 2. How can I get information about a particular cell on the screen?
+You can get information on any displayed cell on the screen by simply calling this method:
+
+`public func cellStatusForDateAtRow(row: Int, column: Int) -> CellState?`
+
+This will return a CellState object of any date on the screen at the provided row and column.

@@ -139,3 +139,5 @@ Your cell now has the ability to display text and color based on which day of th
             self.calendarView.registerCellViewXib(fileName: "CellView")
         }
 ```
+
+#### Completed! See the frequently asked questions to learn more.

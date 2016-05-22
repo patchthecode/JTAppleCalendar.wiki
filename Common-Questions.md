@@ -22,3 +22,22 @@ You can get information on any displayed cell on the screen by simply calling th
 `public func cellStatusForDateAtRow(row: Int, column: Int) -> CellState?`
 
 This will return a CellState object of any date on the screen at the provided row and column.
+
+### 3. How do i add a section header?
+If you are adding section headers you do it as follows:
+
+1. create a yourCustomHeader.xib file and design it how ever you want. Follow the same steps for creating the custom cell shown in the the [Getting Started](https://github.com/patchthecode/JTAppleCalendar/wiki/Setup-the-calendar-in-this-quick-tutorial) tutorial. The only difference is that the view should be a subclass of `JTAppleHeaderView`. All other steps is the same
+2. Register your class just like you did the cell in the tutorial.
+```swift
+calendarView.registerHeaderViewXibs(fileNames: ["PinkSectionHeaderView"])
+```
+3. Finally, If youre registering only one header, then you *must* implement the following 2 delegate methods:
+```swift
+func calendar(calendar: JTAppleCalendarView, sectionHeaderSizeForDate date: (startDate: NSDate, endDate: NSDate)) -> CGSize 
+func calendar(calendar: JTAppleCalendarView, isAboutToDisplaySectionHeader header: JTAppleHeaderView, date: (startDate: NSDate, endDate: NSDate), identifier: String)
+```
+
+If you registered more than one header however, you must implement additional method:
+```swift
+func calendar(calendar: JTAppleCalendarView, sectionHeaderIdentifierForDate date: (startDate: NSDate, endDate: NSDate)) -> String?
+```

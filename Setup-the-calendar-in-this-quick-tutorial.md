@@ -76,9 +76,10 @@ Lets setup the delegate methods in your viewController. I have called my viewCon
 extension ViewController: JTAppleCalendarViewDataSource, JTAppleCalendarViewDelegate  {
     // Setting up manditory protocol method 
     func configureCalendar(calendar: JTAppleCalendarView) -> (startDate: NSDate, endDate: NSDate, calendar: NSCalendar) {
-        // Assuming you have a: let formatter = NSDateFormatter() declared in your view controller.
-        // The following demonstrates that you can provide dates both from NSDate() and NSDateFormatter()
-        // For purposes of this tutorial, if you do not have a formatter declared, then simply supply what ever date you want or create a formatter now. Just make sure that the start date is less than the endDate.
+        // You can set your date using NSDate() or NSDateFormatter. Your choice.
+        let formatter = NSDateFormatter()
+        formatter.dateFormat = "yyyy MM dd"
+
         let firstDate = formatter.dateFromString("2016 01 05") 
         let secondDate = NSDate()
         let aCalendar = NSCalendar.currentCalendar() // Properly configure your calendar to your time zone here

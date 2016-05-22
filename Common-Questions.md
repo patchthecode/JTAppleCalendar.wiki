@@ -23,7 +23,7 @@ You can get information on any displayed cell on the screen by simply calling th
 
 This will return a CellState object of any date on the screen at the provided row and column.
 
-### 3. How do i add a section header?
+### 3. How do I add a section header?
 If you are adding section headers you do it as follows:
 
 1. create a yourCustomHeader.xib file and design it how ever you want. Follow the same steps for creating the custom cell shown in the the [Getting Started](https://github.com/patchthecode/JTAppleCalendar/wiki/Setup-the-calendar-in-this-quick-tutorial) tutorial. The only difference is that the view should be a subclass of `JTAppleHeaderView`. All other steps is the same

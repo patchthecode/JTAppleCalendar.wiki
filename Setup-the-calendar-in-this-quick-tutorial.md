@@ -54,7 +54,6 @@ Similar to UITableView protocols, your viewController has to conform to 2 protoc
 ```swift
     // These methods are optional.
     // I tried to keep them as close to UITableView protocols as possible to keep them self descriptive
-
     func calendar(calendar : JTAppleCalendarView, canSelectDate date : NSDate, cell: JTAppleDayCellView, cellState: CellState)->Bool
     func calendar(calendar : JTAppleCalendarView, canDeselectDate date : NSDate, cell: JTAppleDayCellView, cellState: CellState)->Bool
     func calendar(calendar : JTAppleCalendarView, didSelectDate date : NSDate, cell: JTAppleDayCellView?, cellState: CellState)

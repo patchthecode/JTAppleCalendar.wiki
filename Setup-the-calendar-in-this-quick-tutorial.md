@@ -159,7 +159,7 @@ Well if you followed this tutorial exactly, then your calendar should look like 
 ![Unimpreessinve](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/unimpressiveCal.png)
 
 Pretty unimpressive... :/ 
-Since I am not that great of a designer yet, I will copy what of the users of this frame work has done with this calendar control [here](https://github.com/patchthecode/JTAppleCalendar/issues/2). Click on that link and scroll down till you see the purple calendar. That's the one we'll attempt to make.
+Since I am not that great of a designer yet, I will copy what one of the users of this framework has done with this calendar control [here](https://github.com/patchthecode/JTAppleCalendar/issues/2). Click on that link and scroll down till you see the purple calendar. That's the one we'll attempt to make.
 
 #### Setting up the color 
 ___

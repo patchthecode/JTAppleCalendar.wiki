@@ -36,7 +36,7 @@ Like a UITableView, the cell has 2 parts.
 
 ##### 2. The calendarView
 ---
-* This step is easy. Go to your Storyboard and add a `UIView` to it. Set the class of the view to be `JTAppleCalendarView`. Then setup an outlet for it to your viewController. You can setup your autolayout constrainst for the calendar view at this point.
+* This step is easy. Go to your Storyboard and add a `UIView` to it. Using the same procedure like you did above for the `CellView.xib` diagram above, Set the subclass of this UIView to be `JTAppleCalendarView`. Then setup an outlet for it to your viewController. You can setup your autolayout constrainst for the calendar view at this point.
 
 
 ##### Whats next?

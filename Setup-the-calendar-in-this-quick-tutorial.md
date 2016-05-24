@@ -32,7 +32,7 @@ Like a UITableView, the cell has 2 parts.
 - Third, change the name of the class to one you just created: *CellView*
 - Then connect your UILabel to your `dayLabel` outlet
 
-![Instructions](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/setupInstructions.png)
+![Instructions](https://img42.com/Ue5q3)
 
 ##### 2. The calendarView
 ---
@@ -155,6 +155,8 @@ Your cell now has the ability to display text and color based on which day of th
 Well if you followed this tutorial exactly, then you calendar should look like this.
 ![unImpressive](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/unImpressiveCalc.png)
 
+Pretty unimpressive... :/ 
+Let's add some color.
 
 Create all the other views on your xib that you need. Dots view, customWhatEverView etc. Then create the functionality of it just like you did in the example above.
 If you're really out of ideas, using the same procedure above, why not try to create a background circular shaped SelectedView to appear when ever you tap on a date cell? You can also download the example project on Github and see the possibilities.

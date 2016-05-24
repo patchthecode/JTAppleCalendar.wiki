@@ -156,7 +156,32 @@ Well if you followed this tutorial exactly, then your calendar should look like 
 ![Unimpreessinve](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/unimpressiveCal.png)
 
 Pretty unimpressive... :/ 
-Let's add some color.
+Since I am not that great of a designer yet, I will copy what of the users of this frame work has done with this calendar control [here](https://github.com/patchthecode/JTAppleCalendar/issues/2). Click on that link and scroll down till you see the purple calendar. That's the one we'll attempt to make.
+
+Let's cheat a bit. Paste this code anywhere in your project. I'll put it in the CellView.swift file.
+```swift
+class CellView: JTAppleDayCellView {
+...
+...
+}
+
+extension UIColor {
+    convenience init(colorWithHexValue value: Int, alpha:CGFloat = 1.0){
+        self.init(
+            red: CGFloat((value & 0xFF0000) >> 16) / 255.0,
+            green: CGFloat((value & 0x00FF00) >> 8) / 255.0,
+            blue: CGFloat(value & 0x0000FF) / 255.0,
+            alpha: alpha
+        )
+    }
+}
+```
+This code allows us to create UIColors from Hex codes. With the code above pasted, change this line of code `var weekendDayColor = UIColor.grayColor()` to this line
+
+Head over to your CellView.xib and change the cell background color to: #3A284C on interface builder. This is a dark color, so head over to the CellView.swift file you created earlier and change this line `var normalDayColor = UIColor.blackColor()` to this line `var normalDayColor = UIColor(colorWithHexValue: 0xECEAED)` to brighten it up a bit. And change this line `var weekendDayColor = UIColor.grayColor()` to this `var weekendDayColor = UIColor(colorWithHexValue: 0x574865)`
+
+
+ 
 
 Create all the other views on your xib that you need. Dots view, customWhatEverView etc. Then create the functionality of it just like you did in the example above.
 If you're really out of ideas, using the same procedure above, why not try to create a background circular shaped SelectedView to appear when ever you tap on a date cell? You can also download the example project on Github and see the possibilities.

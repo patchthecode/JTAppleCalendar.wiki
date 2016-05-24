@@ -1,4 +1,7 @@
 ###Quick tutorial - How to setup the calendar
+**Note**: If at any point in this tutorial, you believe that you have already grasped the concept, then you can drop out at any time 👍 
+
+________________
 
 JTAppleCalendar is similar to setting up a UITableView with a custom cell.
 ![Calendar Overview](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/CalendarArchitecture.png)
@@ -158,8 +161,11 @@ Well if you followed this tutorial exactly, then your calendar should look like 
 Pretty unimpressive... :/ 
 Since I am not that great of a designer yet, I will copy what of the users of this frame work has done with this calendar control [here](https://github.com/patchthecode/JTAppleCalendar/issues/2). Click on that link and scroll down till you see the purple calendar. That's the one we'll attempt to make.
 
+#### Setting up the color 
+___
 Let's cheat a bit. Paste this code anywhere in your project. I'll put it in the CellView.swift file.
 ```swift
+// Paste the code outside of the CellView class
 class CellView: JTAppleDayCellView {
 ...
 ...
@@ -178,7 +184,11 @@ extension UIColor {
 ```
 This code allows us to create UIColors from Hex codes. With the code above pasted, change this line of code `var weekendDayColor = UIColor.grayColor()` to this line
 
-Head over to your CellView.xib and change the cell background color to: #3A284C on interface builder. This is a dark color, so head over to the CellView.swift file you created earlier and change this line `var normalDayColor = UIColor.blackColor()` to this line `var normalDayColor = UIColor(colorWithHexValue: 0xECEAED)` to brighten it up a bit. And change this line `var weekendDayColor = UIColor.grayColor()` to this `var weekendDayColor = UIColor(colorWithHexValue: 0x574865)`
+Head over to your CellView.xib and change the cell background color to: #3A284C on interface builder. This is a dark color, so head over to the CellView.swift file you created earlier and change this line `var normalDayColor = UIColor.blackColor()` to this line `var normalDayColor = UIColor(colorWithHexValue: 0xECEAED)` to brighten it up a bit. And change this line `var weekendDayColor = UIColor.grayColor()` to this `var weekendDayColor = UIColor(colorWithHexValue: 0x574865)`. 
+
+> Note: This is not the most efficient code. You do not want to be creating a new UIColor instance every time right? Cache this where necessary.
+
+Your calendar will now look like this: ![Almost complete](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/almostCompleteCal.png)
 
 
  

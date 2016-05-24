@@ -182,7 +182,7 @@ extension UIColor {
     }
 }
 ```
-This code allows us to create UIColors from Hex codes. With the code above pasted, change this line of code `var weekendDayColor = UIColor.grayColor()` to this line
+This code allows us to create UIColors from Hex codes. 
 
 Head over to your CellView.xib and change the cell background color to: #3A284C on interface builder. This is a dark color, so head over to the CellView.swift file you created earlier and change this line `var normalDayColor = UIColor.blackColor()` to this line `var normalDayColor = UIColor(colorWithHexValue: 0xECEAED)` to brighten it up a bit. And change this line `var weekendDayColor = UIColor.grayColor()` to this `var weekendDayColor = UIColor(colorWithHexValue: 0x574865)`. 
 

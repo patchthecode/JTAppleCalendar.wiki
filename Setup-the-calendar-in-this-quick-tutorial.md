@@ -188,10 +188,20 @@ Head over to your CellView.xib and change the cell background color to: #3A284C 
 
 > Note: This is not the most efficient code. You do not want to be creating a new UIColor instance every time right? Cache this where necessary.
 
-Your calendar will now look like this: ![Almost complete](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/almostCompleteCal.png)
+Your calendar will now look like this: 
 
+![Almost complete](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/almostCompleteCal.png)
 
- 
+Lets get rid of the white spaces. By default, the calendar has a cell inset of 3,3. I may change this to 0,0 if enough of you complain. Head to you viewController.swift file and add this line of code in your viewDidLoad()
+
+```swift
+calendarView.cellInset = CGPoint(x: 0, y: 0)               // default is (3,3)
+```
+Your calendar will now look like this:
+
+![completed calendar](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/completeCal.png)
+
+Ok.. tutorial over.. I'm tired. If any of you want to create a better tutorial for me or complete this one feel free to do so. The next steps would be to implement you click delegates etc etc.
 
 Create all the other views on your xib that you need. Dots view, customWhatEverView etc. Then create the functionality of it just like you did in the example above.
 If you're really out of ideas, using the same procedure above, why not try to create a background circular shaped SelectedView to appear when ever you tap on a date cell? You can also download the example project on Github and see the possibilities.

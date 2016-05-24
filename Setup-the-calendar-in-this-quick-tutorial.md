@@ -152,8 +152,8 @@ Your cell now has the ability to display text and color based on which day of th
 #### Completed! Where to go from here?
 ---
 
-Well if you followed this tutorial exactly, then you calendar should look like this.
-![unImpressive](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/unImpressiveCalc.png)
+Well if you followed this tutorial exactly, then your calendar should look like this.
+![Unimpreessinve](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/unimpressiveCal.png)
 
 Pretty unimpressive... :/ 
 Let's add some color.

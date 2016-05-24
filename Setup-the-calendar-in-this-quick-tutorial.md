@@ -201,7 +201,7 @@ Your calendar will now look like this:
 
 ![completed calendar](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/completeCal.png)
 
-Ok.. tutorial over.. I'm tired. If any of you want to create a better tutorial for me or complete this one feel free to do so. The next steps would be to implement you click delegates etc etc.
+Ok.. tutorial over.. I'm tired. If any of you want to create a better tutorial for me or complete this one feel free to do so. The next steps would be to implement your click delegates etc etc. Building this calendar is very similar to a UITableView. Enjoy.
 
 Create all the other views on your xib that you need. Dots view, customWhatEverView etc. Then create the functionality of it just like you did in the example above.
 If you're really out of ideas, using the same procedure above, why not try to create a background circular shaped SelectedView to appear when ever you tap on a date cell? You can also download the example project on Github and see the possibilities.

@@ -35,7 +35,7 @@ Like a UITableView, the cell has 2 parts.
 - Third, change the name of the class to one you just created: *CellView*
 - Then connect your UILabel to your `dayLabel` outlet
 
-![Instructions](https://img42.com/Ue5q3)
+![Instructions](https://github.com/patchthecode/JTAppleCalendar/blob/master/Images/setupInstructions.png)
 
 ##### 2. The calendarView
 ---

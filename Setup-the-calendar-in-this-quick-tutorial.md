@@ -58,7 +58,7 @@ Similar to UITableView protocols, your viewController has to conform to 2 protoc
 
 ```swift
     // This method is required. You provide a startDate, endDate, and a calendar configured to your liking.
-    func configureCalendar(calendar: JTAppleCalendarView) -> (startDate: NSDate, endDate: NSDate, calendar: NSCalendar)
+    func configureCalendar(calendar: JTAppleCalendarView) -> (startDate: NSDate, endDate: NSDate, numberOfRows: Int, calendar: NSCalendar)
 ```
 
 * JTAppleCalendarViewDelegate
@@ -82,25 +82,28 @@ Similar to UITableView protocols, your viewController has to conform to 2 protoc
 Lets setup the delegate methods in your viewController. I have called my viewController simply `ViewController`. Also, I prefer setting up my protocols on my controllers using extensions to keep my code neat, but you can put it where ever youre accustomed to. This function needs 3 variables returned. 
 - Start boundary date 
 - End boundary date 
+- The number of rows per month you want displayed
 - Calendar which you should configure to the time zone of your liking.
 
 ```swift
 extension ViewController: JTAppleCalendarViewDataSource, JTAppleCalendarViewDelegate  {
     // Setting up manditory protocol method 
-    func configureCalendar(calendar: JTAppleCalendarView) -> (startDate: NSDate, endDate: NSDate, calendar: NSCalendar) {
+    func configureCalendar(calendar: JTAppleCalendarView) -> (startDate: NSDate, endDate: NSDate, numberOfRows: Int, calendar: NSCalendar) {
         // You can set your date using NSDate() or NSDateFormatter. Your choice.
         let formatter = NSDateFormatter()
         formatter.dateFormat = "yyyy MM dd"
 
         let firstDate = formatter.dateFromString("2016 01 05") 
         let secondDate = NSDate()
+        let numberOfRows = 6
         let aCalendar = NSCalendar.currentCalendar() // Properly configure your calendar to your time zone here
-        return (startDate: firstDate!, endDate: secondDate, calendar: aCalendar)
+        
+        return (startDate: firstDate!, endDate: secondDate, numberOfRows: numberOfRows, calendar: aCalendar)
     }
 }
 ```
 
-Now that JTAppleCalendar knows its `startDate`, `endDate`, and `calendarFormat`, Let's setup up the protocol method to allow us to see the beautiful date cells we have designed earlier.
+Now that JTAppleCalendar knows its `startDate`, `endDate`, `numberOfRows` and `calendarFormat`, Let's setup up the protocol method to allow us to see the beautiful date cells we have designed earlier.
 
 Just like UITableViewCell is about to be displayed on a tableView protocol method, so is this JTAppleDayCellView about to be displayed. We will now apply some custom configuration to our cell before it is displayed on screen. Add the following code to your extension. 
 

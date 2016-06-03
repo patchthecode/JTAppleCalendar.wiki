@@ -1,4 +1,6 @@
-### 1. How do I disable a Date from being tapped?
+
+
+### 1. [How do I disable a Date from being tapped]?
 
 It's pretty much the same as any UIView.
 You can disable a cell by setting userInteractionEnabled of the CalendarCell to true or false.
@@ -36,7 +38,7 @@ calendarView.registerHeaderViewXibs(fileNames: ["PinkSectionHeaderView"])
 func calendar(calendar: JTAppleCalendarView, sectionHeaderSizeForDate date: (startDate: NSDate, endDate: NSDate)) -> CGSize 
 func calendar(calendar: JTAppleCalendarView, isAboutToDisplaySectionHeader header: JTAppleHeaderView, date: (startDate: NSDate, endDate: NSDate), identifier: String)
 ```
-
+[How do I disable a Date from being tapped?](#300)
 If you registered more than one header however, you must implement additional method:
 ```swift
 func calendar(calendar: JTAppleCalendarView, sectionHeaderIdentifierForDate date: (startDate: NSDate, endDate: NSDate)) -> String?

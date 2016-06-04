@@ -71,7 +71,7 @@ override func viewDidLoad() {
         let currentDate = self.calendarView.currentCalendarDateSegment()
     }
 }
-
+```
 3) You can also accomplish the same as above with the following code
 
 ```swift

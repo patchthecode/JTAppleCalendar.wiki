@@ -1,6 +1,4 @@
-
-
-### 1. [How do I disable a Date from being tapped]?
+### 1. How do I disable a Date from being tapped?
 
 It's pretty much the same as any UIView.
 You can disable a cell by setting userInteractionEnabled of the CalendarCell to true or false.
@@ -38,8 +36,46 @@ calendarView.registerHeaderViewXibs(fileNames: ["PinkSectionHeaderView"])
 func calendar(calendar: JTAppleCalendarView, sectionHeaderSizeForDate date: (startDate: NSDate, endDate: NSDate)) -> CGSize 
 func calendar(calendar: JTAppleCalendarView, isAboutToDisplaySectionHeader header: JTAppleHeaderView, date: (startDate: NSDate, endDate: NSDate), identifier: String)
 ```
-[How do I disable a Date from being tapped?](#300)
+
 If you registered more than one header however, you must implement additional method:
 ```swift
 func calendar(calendar: JTAppleCalendarView, sectionHeaderIdentifierForDate date: (startDate: NSDate, endDate: NSDate)) -> String?
+```
+
+### 4. Common reloading patterns
+
+1) No scrolling on `viewDidload()`. We just want to setup our labels with the current date
+```swift
+override func viewDidLoad() {
+...
+    calendarView.reloadData()
+    let currentDate = self.calendarView.currentCalendarDateSegment()
+}
+```
+2) We just reloaded the calendarView. We want to scroll to a particular date
+```swift
+override func viewDidLoad() {
+...
+    calendarView.reloadData()
+    // You can do any of the following based on your needs
+
+    //1. This automatically triggers your delegates
+    calendarView.scrollToDate(myDate) 
+
+    //2. Self explanatory. 
+    calendarView.scrollToDate(NSDate(), triggerScrollToDateDelegate: false)
+
+    //3. After we reload, we may want to scroll to a date and run some code when scrolling completes.
+    //   If code needs to be run after the scrolling, it must be placed in the trailing closure
+    calendarView.scrollToDate(NSDate(), triggerScrollToDateDelegate: false){
+        let currentDate = self.calendarView.currentCalendarDateSegment()
+    }
+}
+
+3) You can also accomplish the same as above with the following code
+
+```swift
+calendarView.reloadData(withAnchorDate: NSDate()){
+    let currentDate = self.calendarView.currentCalendarDateSegment()
+}
 ```

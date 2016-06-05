@@ -63,11 +63,11 @@ override func viewDidLoad() {
     calendarView.scrollToDate(myDate) 
 
     //2. Self explanatory. 
-    calendarView.scrollToDate(NSDate(), triggerScrollToDateDelegate: false)
+    calendarView.scrollToDate(myDate, triggerScrollToDateDelegate: false)
 
     //3. After we reload, we may want to scroll to a date and run some code when scrolling completes.
     //   If code needs to be run after the scrolling, it must be placed in the trailing closure
-    calendarView.scrollToDate(NSDate(), triggerScrollToDateDelegate: false){
+    calendarView.scrollToDate(myDate, triggerScrollToDateDelegate: false){
         let currentDate = self.calendarView.currentCalendarDateSegment()
     }
 }
@@ -75,7 +75,7 @@ override func viewDidLoad() {
 3) You can also accomplish the same as above with the following code
 
 ```swift
-calendarView.reloadData(withAnchorDate: NSDate()){
+calendarView.reloadData(withAnchorDate: myDate){
     let currentDate = self.calendarView.currentCalendarDateSegment()
 }
 ```

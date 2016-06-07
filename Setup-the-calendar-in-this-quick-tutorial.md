@@ -79,7 +79,7 @@ Similar to UITableView protocols, your viewController has to conform to 2 protoc
 
 
 ##### Setting up the delegate methods
-Lets setup the delegate methods in your viewController. I have called my viewController simply `ViewController`. Also, I prefer setting up my protocols on my controllers using extensions to keep my code neat, but you can put it where ever youre accustomed to. This function needs 3 variables returned. 
+Lets setup the delegate methods in your viewController. I have called my viewController simply `ViewController`. Also, I prefer setting up my protocols on my controllers using extensions to keep my code neat, but you can put it where ever youre accustomed to. This function needs 4 variables returned. 
 - Start boundary date 
 - End boundary date 
 - The number of rows per month you want displayed

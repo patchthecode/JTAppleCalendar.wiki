@@ -41,8 +41,35 @@ If you registered more than one header however, you must implement additional me
 ```swift
 func calendar(calendar: JTAppleCalendarView, sectionHeaderIdentifierForDate date: (startDate: NSDate, endDate: NSDate)) -> String?
 ```
+### 4. I have some dates from a server, how do I have them selected before my application starts?
+You can have them selected by using the selectDate function.
 
-### 4. Common reloading patterns
+```swift
+self.calendarView.selectDates([NSDate()])
+```
+Keep in mind that this function triggers the didSelect delegate. Sometimes, you may not want this delegate to be called. In that case you can use the other options of this same function.
+
+```swift
+self.calendarView.selectDates([NSDate()], triggerSelectionDelegate: false)
+```
+
+**Note:** If you called a `calendarView.reloadData()` function, and you want to do a selection right afterward. Then doing it like the following will not work properly:
+
+```swift
+// Common mistake
+calendarView.reloadData()
+self.calendarView.selectDates([NSDate()])
+```
+This may not work because `reloadData()` occurs on another thread. Below is the proper way
+```swift
+// Proper way
+calendarView.reloadData() {
+    self.calendarView.selectDates([NSDate()])
+}
+```
+
+
+### 5. Common reloading patterns
 
 1) No scrolling on `viewDidload()`. We just want to setup our labels with the current date
 ```swift

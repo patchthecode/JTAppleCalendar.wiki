@@ -154,7 +154,7 @@ Your cell now has the ability to display text and color based on which day of th
             self.calendarView.dataSource = self
             self.calendarView.delegate = self
             self.calendarView.registerCellViewXib(fileName: "CellView")
-        }
+    }
 ```
 
 #### Completed! Where to go from here?
@@ -200,7 +200,16 @@ Your calendar will now look like this:
 Lets get rid of the white spaces. By default, the calendar has a cell inset of 3,3. I may change this to 0,0 if enough of you complain. Head to you viewController.swift file and add this line of code in your viewDidLoad()
 
 ```swift
-calendarView.cellInset = CGPoint(x: 0, y: 0)               // default is (3,3)
+    override func viewDidLoad() {
+        super.viewDidLoad()
+            self.calendarView.dataSource = self
+            self.calendarView.delegate = self
+            self.calendarView.registerCellViewXib(fileName: "CellView")
+
+            // Add this new line
+            calendarView.cellInset = CGPoint(x: 0, y: 0)               // default is (3,3)
+    }
+
 ```
 Your calendar will now look like this:
 

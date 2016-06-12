@@ -85,6 +85,8 @@ Lets setup the delegate methods in your viewController. I have called my viewCon
 - The number of rows per month you want displayed
 - Calendar which you should configure to the time zone of your liking.
 
+Paste the following code in your project.
+
 ```swift
 extension ViewController: JTAppleCalendarViewDataSource, JTAppleCalendarViewDelegate  {
     // Setting up manditory protocol method 

@@ -27,6 +27,7 @@ This will return a CellState object of any date on the screen at the provided ro
 If you are adding section headers you do it as follows:
 
 1) create a yourCustomHeader.xib file and design it how ever you want. Follow the same steps for creating the custom cell shown in the the [Getting Started](https://github.com/patchthecode/JTAppleCalendar/wiki/Setup-the-calendar-in-this-quick-tutorial) tutorial. The only difference is that the view should be a subclass of `JTAppleHeaderView`. All other steps is the same
+
 2) Register your class just like you did the cell in the tutorial.
 ```swift
 calendarView.registerHeaderViewXibs(fileNames: ["PinkSectionHeaderView"])

@@ -1,4 +1,4 @@
-### 1. How do I disable a Date from being tapped?
+### 1. How do I disable a Date from being tapped? / How do I make dates invisible?
 
 It's pretty much the same as any UIView.
 You can disable a cell by setting userInteractionEnabled of the CalendarCell to true or false.

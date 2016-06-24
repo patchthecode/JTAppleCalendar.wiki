@@ -14,7 +14,15 @@ if cellState.belongsTo = .ThisMonth {
    self.userInteractionEnabled = false
 }
 ```
-Cells can also be made hidden with the same approach. Just set the view's hidden property to false.
+Cells can also be made hidden with the same approach. Just set the view's hidden property to false. The following line of code will only hide dates belonging to the previous month.
+
+```swift
+if cellState.dateBelongsTo == .PreviousMonthWithinBoundary {
+    self.hidden = false
+} else {
+    self.hidden = true
+}
+```
 
 ### 2. How can I get information about a particular cell on the screen?
 You can get information on any displayed cell on the screen by simply calling this method:

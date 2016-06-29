@@ -24,12 +24,25 @@ if cellState.dateBelongsTo == .PreviousMonthWithinBoundary {
 }
 ```
 
-### 2. How can I get information about a particular cell on the screen?
-You can get information on any displayed cell on the screen by simply calling this method:
+### 2. How do I set the number of rows per month to 4 or 5?
+You can't. The calendar displays 1, 2, 3 & 6 rows. Setting it to 4 or 5, forcefully resets it to 6.
 
-`public func cellStatusForDateAtRow(row: Int, column: Int) -> CellState?`
+And why? Because sometimes a month can take up 6 rows maximum. 
+  - If you set it to 1, then 6 is divisible by 1. Therefore, there will be 6 single rows to display the month.
+  - If you set it to 2, then 6 is divisible by 2. Therefore, there will be 3 double rows to display the month.
+  - Setting to 3 means, 2 triple rows displayed to display a month.
+  - Setting to six means 1 single 6 row section to display a month.
 
-This will return a CellState object of any date on the screen at the provided row and column.
+If you have any suggestions on how this can be improved, let me know by opening an issue. If you really do not want to display the 6 then you can simply hide the 6th row when needed. Hiding is as simple as checking the cellState. 
+
+```swift
+// Assuming youre in the cellView class of the sample app provided on Github.
+if cellState.row == 6 {
+   self.hidden = true
+}
+```
+**NOTE** there is an updatecoming where you can disable the calendar from generating unnecessary end rows. So lets say your month has 5 rows, it will display 5. But if your month has 6 rows, it will display 6. This update is coming soon, but in the mean time, use the methods shown above, or open an issue and I will try to find a better solution for you.
+
 
 ### 3. How do I add a section header?
 If you are adding section headers you do it as follows:

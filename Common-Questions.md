@@ -24,6 +24,13 @@ if cellState.dateBelongsTo == .PreviousMonthWithinBoundary {
 }
 ```
 
+* `.ThisMonth` = the date to be displayed belongs to the month section
+* `.PreviousMonthWithinBoundary` = date belongs to the previous month, and it is within the date boundary you set
+* `.PreviousMonthOutsideBoundary` = date belongs to previous month, and it is outside the boundary you have set
+* `.FollowingMonthWithinBoundary` = date belongs to following month, within boundary
+* `.FollowingMonthOutsideBoundary` = date belongs to following month, outside boundary
+
+
 ### 2. How do I set the number of rows per month to 4 or 5?
 You can't. The calendar displays 1, 2, 3 & 6 rows. Setting it to 4 or 5, forcefully resets it to 6.
 

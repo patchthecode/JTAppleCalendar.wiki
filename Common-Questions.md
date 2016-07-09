@@ -135,3 +135,19 @@ calendarView.reloadData(withAnchorDate: myDate){
     let currentDate = self.calendarView.currentCalendarDateSegment()
 }
 ```
+
+### 6. How do I test your latest code to see if my bug is fixed there?
+
+To test the master branch with your current project do this:
+
+Go to your pod file, and change your JTAppleCalendar pod to this:
+```
+pod 'JTAppleCalendar', :git => 'https://github.com/patchthecode/JTAppleCalendar.git', :commit => '591e744adadec1ed69bf5318e3e9c5e46dc6dd3f'
+```
+
+Then do a:
+```
+pod install
+```
+
+keep in mind that -> `591e744adadec1ed69bf5318e3e9c5e46dc6dd3f` is the latest commit as of this date. 

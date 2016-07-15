@@ -142,7 +142,7 @@ To test the master branch with your current project do this:
 
 Go to your pod file, and change your JTAppleCalendar pod to this:
 ```
-pod 'JTAppleCalendar', :git => 'https://github.com/patchthecode/JTAppleCalendar.git''591e744adadec1ed69bf5318e3e9c5e46dc6dd3f'
+pod 'JTAppleCalendar', :git => 'https://github.com/patchthecode/JTAppleCalendar.git'
 ```
 
 Then do a:

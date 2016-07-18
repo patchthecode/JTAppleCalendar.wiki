@@ -135,8 +135,12 @@ calendarView.reloadData(withAnchorDate: myDate){
     let currentDate = self.calendarView.currentCalendarDateSegment()
 }
 ```
+### 6. Help!! I seem to have some extra space shown above my calendar view.
+If this does not solve your problem, then let me know -> https://github.com/patchthecode/JTAppleCalendar/issues/31#issuecomment-222337818
 
-### 6. How do I test your latest code to see if my bug is fixed there?
+
+
+### 7. How do I test your latest code to see if my bug is fixed there?
 
 To test the master branch with your current project do this:
 

@@ -1,4 +1,13 @@
-### 1. How do I disable a Date from being tapped? / How do I make dates invisible?
+1. [How do I disable a Date from being tapped? / How do I make dates invisible?](#1)
+2. [How do I set the number of rows per month to 4 or 5?](#2)
+3. [How do I add a section header?](#3)
+4. [I have some dates from a server, how do I have them selected before my application starts?](#4)
+5. [Common reloading patterns](#5)
+6. [Help!! I seem to have some extra space shown above my calendar view.](#6)
+7. [How do I test your latest code to see if my bug is fixed there?](#7)
+
+## 1
+### How do I disable a Date from being tapped? / How do I make dates invisible?
 
 It's pretty much the same as any UIView.
 You can disable a cell by setting userInteractionEnabled of the CalendarCell to true or false.
@@ -30,8 +39,8 @@ if cellState.dateBelongsTo == .PreviousMonthWithinBoundary {
 * `.FollowingMonthWithinBoundary` = date belongs to following month, within boundary
 * `.FollowingMonthOutsideBoundary` = date belongs to following month, outside boundary
 
-
-### 2. How do I set the number of rows per month to 4 or 5?
+## 2
+### How do I set the number of rows per month to 4 or 5?
 You can't. The calendar displays 1, 2, 3 & 6 rows. Setting it to 4 or 5, forcefully resets it to 6.
 
 And why? Because sometimes a month can take up 6 rows maximum. 
@@ -50,8 +59,8 @@ if cellState.row == 6 {
 ```
 **NOTE**: there is an updatecoming where you can disable the calendar from generating unnecessary end rows. So lets say your month has 5 rows, it will display 5. But if your month has 6 rows, it will display 6. This update is coming soon, but in the mean time, use the methods shown above, or open an issue and I will try to find a better solution for you.
 
-
-### 3. How do I add a section header?
+## 3
+### How do I add a section header?
 If you are adding section headers you do it as follows:
 
 1) create a yourCustomHeader.xib file and design it how ever you want. Follow the same steps for creating the custom cell shown in the the [Getting Started](https://github.com/patchthecode/JTAppleCalendar/wiki/Setup-the-calendar-in-this-quick-tutorial) tutorial. The only difference is that the view should be a subclass of `JTAppleHeaderView`. All other steps is the same
@@ -70,7 +79,9 @@ If you registered more than one header however, you must implement additional me
 ```swift
 func calendar(calendar: JTAppleCalendarView, sectionHeaderIdentifierForDate date: (startDate: NSDate, endDate: NSDate)) -> String?
 ```
-### 4. I have some dates from a server, how do I have them selected before my application starts?
+
+## 4
+### I have some dates from a server, how do I have them selected before my application starts?
 You can have them selected by using the selectDate function.
 
 ```swift
@@ -97,8 +108,8 @@ calendarView.reloadData() {
 }
 ```
 
-
-### 5. Common reloading patterns
+## 5
+### Common reloading patterns
 
 1) No scrolling on `viewDidload()`. We just want to setup our labels with the current date
 ```swift
@@ -135,12 +146,14 @@ calendarView.reloadData(withAnchorDate: myDate){
     let currentDate = self.calendarView.currentCalendarDateSegment()
 }
 ```
-### 6. Help!! I seem to have some extra space shown above my calendar view.
+
+## 6
+### Help!! I seem to have some extra space shown above my calendar view.
 If this does not solve your problem, then let me know -> https://github.com/patchthecode/JTAppleCalendar/issues/31#issuecomment-222337818
 
 
-
-### 7. How do I test your latest code to see if my bug is fixed there?
+## 7
+### How do I test your latest code to see if my bug is fixed there?
 
 To test the master branch with your current project do this:
 

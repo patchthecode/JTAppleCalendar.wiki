@@ -4,7 +4,8 @@
 4. [I have some dates from a server, how do I have them selected before my application starts?](#4)
 5. [Common reloading patterns](#5)
 6. [Help!! I seem to have some extra space shown above my calendar view.](#6)
-7. [How do I test your latest code to see if my bug is fixed there?](#7)
+7. [Is it possible to show two months on the same screen?][#7]
+8. [How do I test your latest code to see if my bug is fixed there?](#8)
 
 ## 1
 ### How do I disable a Date from being tapped? / How do I make dates invisible?
@@ -151,8 +152,16 @@ calendarView.reloadData(withAnchorDate: myDate){
 ### Help!! I seem to have some extra space shown above my calendar view.
 If this does not solve your problem, then let me know -> https://github.com/patchthecode/JTAppleCalendar/issues/31#issuecomment-222337818
 
-
 ## 7
+### Is it possible to show two months on the same screen?
+This would mean that you wish to make your date cells smaller. Try using the following property:
+```swift
+let someSmallerDateCellValue = 20
+calendarView.itemSize = someSmallerDateCellValue
+```
+
+
+## 8
 ### How do I test your latest code to see if my bug is fixed there?
 
 To test the master branch with your current project do this:

@@ -4,7 +4,7 @@
 4. [I have some dates from a server, how do I have them selected before my application starts?](#4)
 5. [Common reloading patterns](#5)
 6. [Help!! I seem to have some extra space shown above my calendar view.](#6)
-7. [Is it possible to show two months on the same screen?][#7]
+7. [Is it possible to show two months on the same screen?](#7)
 8. [How do I test your latest code to see if my bug is fixed there?](#8)
 
 ## 1

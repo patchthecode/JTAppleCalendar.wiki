@@ -175,3 +175,4 @@ Then do a:
 ```
 pod install
 ```
+You can switch back to what you had before once you're done. Nothing on your project will be affected (Unless you actually made changes to the JTAppleCalendar internal code. If you did that, it will be reset)

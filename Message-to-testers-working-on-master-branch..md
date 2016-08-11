@@ -29,5 +29,5 @@ This will call the calendar to have smooth scroll without stopping. But when it 
 6. `calendarView.scrollingMode = .NonStopTo(customInterval: val1, withResistance: val2)`
 This will call the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a custom value you have set.
 
-7. `calendarView.scrollingMode = .None
+7. `calendarView.scrollingMode = .None`
 No stopping. No Snapping. Only fluid scrolling.

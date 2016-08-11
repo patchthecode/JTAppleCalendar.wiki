@@ -13,8 +13,7 @@ calendarView.scrollingMode
 ```
 You can set it up in the following ways. The names are pretty self explainatory.
 
-1.
-`calendarView.scrollingMode = .StopAtEachCalendarFrameWidth`
+1. `calendarView.scrollingMode = .StopAtEachCalendarFrameWidth`
 This will cause the calendar to scroll, such that it stops at a fixed interval with each scroll. The fixed interval = the width of the calendaView. This mode is identical to the old `calendarView.paging = true`
 
 2. `calendarView.scrollingMode = .StopAtEachSection`

@@ -1,4 +1,5 @@
-master branch has brought with it some changes.
+## Derprecated properties
+Master branch has brought with it some changes.
 The follow properties are deprecated and no longer works.
 
 ```swift
@@ -31,3 +32,18 @@ This will call the calendar to have smooth scroll without stopping. But when it 
 
 7. `calendarView.scrollingMode = .None`
 No stopping. No Snapping. Only fluid scrolling.
+
+
+## Deprecated delegate methods
+Deprecated functions
+```swift
+func calendar(calendar : JTAppleCalendarView, sectionHeaderIdentifierForDate date: (startDate: NSDate, endDate: NSDate)) -> String?
+func calendar(calendar : JTAppleCalendarView, sectionHeaderSizeForDate date: (startDate: NSDate, endDate: NSDate)) -> CGSize
+func calendar(calendar : JTAppleCalendarView, isAboutToDisplaySectionHeader header: JTAppleHeaderView, date: (startDate: NSDate, endDate: NSDate), identifier: String)
+```
+Replacement functions
+```swift
+func calendar(calendar : JTAppleCalendarView, sectionHeaderIdentifierForDate dateRange: (start: NSDate, end: NSDate), belongingTo month: Int) -> String?
+func calendar(calendar : JTAppleCalendarView, sectionHeaderSizeForDate dateRange: (start: NSDate, end: NSDate), belongingTo month: Int) -> CGSize
+func calendar(calendar : JTAppleCalendarView, isAboutToDisplaySectionHeader header: JTAppleHeaderView, dateRange: (start: NSDate, end: NSDate), identifier: String)
+```

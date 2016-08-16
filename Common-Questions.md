@@ -165,8 +165,9 @@ calendarView.itemSize = someSmallerDateCellValue
 ## 8
 ### How do I implement range selection?
 Although the implementation is up to you, two things are necessary: 
-`calendarView.allowsMultipleSelection = true`
-`calendarView.rangeSelectionWillBeUsed = true`
+
+1. `calendarView.allowsMultipleSelection = true`
+2. `calendarView.rangeSelectionWillBeUsed = true`
 
 With this, you can now start selecting your ranges however you want with your code.
 To help you select ranges, the following function is available.

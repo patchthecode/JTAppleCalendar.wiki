@@ -5,7 +5,8 @@
 5. [Common reloading patterns](#5)
 6. [Help!! I seem to have some extra space shown above my calendar view.](#6)
 7. [Is it possible to show two months on the same screen?](#7)
-8. [How do I test your latest code to see if my bug is fixed there?](#8)
+8. [How do I implement range selection?](#8)
+9. [How do I test your latest code to see if my bug is fixed there?](#9)
 
 ## 1
 ### How do I disable a Date from being tapped? / How do I make dates invisible?
@@ -162,6 +163,38 @@ calendarView.itemSize = someSmallerDateCellValue
 
 
 ## 8
+### How do I implement range selection?
+Although the implementation is up to you, two things are necessary: 
+`calendarView.allowsMultipleSelection = true`
+`calendarView.rangeSelectionWillBeUsed = true`
+
+With this, you can now start selecting your ranges however you want with your code.
+To help you select ranges, the following function is available.
+
+```swift
+func selectDates(from startDate: myStartDate to endDate: myEndDate)
+```
+Final step is to check to see what is the type of selection you have on your cell so that you can know when to display for example a circle styled selection, a left-end styled selection, a right-end styled selection or a middle styled selection.
+
+You can have the following code running in two places.
+```swift
+switch cellState.selectedPosition() {
+    case .Full, .Left, .Right:
+        selectedView.backgroundColor = UIColor.yellowColor() // Or you can put what ever you like for your rounded corners, and your stand-alone selected cell
+    case .Middle:
+        selectedView.backgroundColor = UIColor.blueColor() // Or what ever you want for your dates that land in the middle
+    default:
+        selectedView.backgroundColor = nil // Have no selection when a cell is not selected
+}
+```
+
+This code has to be placed in the code path of:
+1. The `isAboutToDisplayCell` delegate function.
+2. The `selectionDidChange` code path. This code path includes both `didSelect`, and `didDeselect` delegate functions.
+Because whenever a cell is selected/deselected, the calendar must update the look of the cell.
+
+
+## 9
 ### How do I test your latest code to see if my bug is fixed there?
 
 To test the master branch with your current project do this:

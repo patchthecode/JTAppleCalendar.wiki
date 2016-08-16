@@ -22,13 +22,13 @@ This will cause the calendar to scroll, such that it stops at a fixed interval w
 
 
 4. `calendarView.scrollingMode = .NonStopToSection(withResistance: someValue)`
-This will call the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a section.
+This will cause the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a section.
 
 5. `calendarView.scrollingMode = .NonStopToCellwithResistance: someValue)`
-This will call the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a cell.
+This will cause the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a cell.
 
 6. `calendarView.scrollingMode = .NonStopTo(customInterval: val1, withResistance: val2)`
-This will call the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a custom value you have set.
+This will cause the calendar to have smooth scroll without stopping. But when it does stop, it will snap to a custom value you have set.
 
 7. `calendarView.scrollingMode = .None`
 No stopping. No Snapping. Only fluid scrolling.

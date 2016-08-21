@@ -6,7 +6,8 @@
 6. [Help!! I seem to have some extra space shown above my calendar view.](#6)
 7. [Is it possible to show two months on the same screen?](#7)
 8. [How do I implement range selection?](#8)
-9. [How do I test your latest code to see if my bug is fixed there?](#9)
+9. [My calendar is lagging on device/ myViews are being randomly repeated across dateCells](#9)
+10. [How do I test your latest code to see if my bug is fixed there?](#10)
 
 ## 1
 ### How do I disable a Date from being tapped? / How do I make dates invisible?
@@ -194,8 +195,19 @@ This code has to be placed in the code path of:
 2. The `selectionDidChange` code path. This code path includes both `didSelect`, and `didDeselect` delegate functions.
 Because whenever a cell is selected/deselected, the calendar must update the look of the cell.
 
-
 ## 9
+### My calendar is lagging on device/ myViews are being randomly repeated across dateCells
+
+Keep in mind that JTAppleCalendar is like a `UITableView`. The function:
+```swift
+func calendar(calendar: JTAppleCalendarView, isAboutToDisplayCell cell: JTAppleDayCellView, date: NSDate, cellState: CellState)
+```
+will be called for every dateCell displayed just like a UITableView `cellForRowAtIndexPath` function. You are required to setup things in this function **fast**. Do not put loops in there or other time consuming task that you would not put in the a UITableView's `cellForRowAtIndexPath` method. This function should exit fast. This should cure your lagging issue. I have tested this calendar with an old iPhone 4s, and all was well.
+
+To cure your random repeating views -> If you have ever done a UITableView before, then inside the `cellForRowAtIndexPath` function, you have to reset the cell before it is used right? You will have to remove that circle you have added. Reset the old text you put, change that image you created etc etc. Therefore you have to do the same thing in your `isAboutToDisplayCell` function. 
+
+
+## 10
 ### How do I test your latest code to see if my bug is fixed there?
 
 To test the master branch with your current project do this:

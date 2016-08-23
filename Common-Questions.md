@@ -2,7 +2,7 @@
 2. [How do I set the number of rows per month to 4 or 5?](#2)
 3. [How do I add a section header?](#3)
 4. [I have some dates from a server, how do I have them selected before my application starts?](#4)
-5. [Common reloading patterns](#5)
+5. [How to reload/scroll to a date on your calendar and update your date labels the CORRECT way.](#5)
 6. [Help!! I seem to have some extra space shown above my calendar view.](#6)
 7. [Is it possible to show two months on the same screen?](#7)
 8. [How do I implement range selection?](#8)
@@ -112,7 +112,7 @@ calendarView.reloadData() {
 ```
 
 ## 5
-### Common reloading patterns
+### How to reload/scroll to a date on your calendar and update your date labels the CORRECT way.
 
 1) No scrolling on `viewDidload()`. We just want to setup our labels with the current date
 ```swift

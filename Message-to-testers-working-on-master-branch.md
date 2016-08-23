@@ -1,5 +1,5 @@
 ## Derprecated properties
-Master branch has brought with it some changes.
+Version 5.0.0 branch has brought with it some changes.
 The follow properties are deprecated and no longer works.
 
 ```swift

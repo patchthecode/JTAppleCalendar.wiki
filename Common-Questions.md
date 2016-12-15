@@ -1,3 +1,6 @@
+### Common questions can now be found [on this link](https://patchthecode.github.io/CommonQuestions/)
+### The information on this page below is now outdated.
+
 1. [How do I disable a Date from being tapped? / How do I make dates invisible?](#1)
 2. [How do I set the number of rows per month to 4 or 5?](#2)
 3. [How do I add a section header?](#3)

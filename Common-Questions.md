@@ -1,6 +1,6 @@
 ### Common questions can now be found [on this link](https://patchthecode.github.io/CommonQuestions/)
 
-### How do I test your latest code to see if my bug is fixed there?
+### How do I test my project with your latest code to see if a bug is fixed there?
 
 To test the master branch with your current project do this:
 

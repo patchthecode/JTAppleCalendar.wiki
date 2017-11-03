@@ -15,3 +15,8 @@ pod install
 ```
 
 You can switch back to what you had before once you're done. Nothing on your project will be affected (Unless you actually made changes to the JTAppleCalendar internal library code itself. If you did that, it will be reset)
+
+
+
+1. Space at atop or scrollview bouncing - https://patchthecode.github.io/CommonProblems/
+2. selection problems - did you cellState.isSelected?

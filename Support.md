@@ -7,4 +7,5 @@ Thank you for your support. I really appreciate it!
 **Support using Salt**: [![](https://www.paypalobjects.com/webstatic/en_US/btn/btn_donate_74x21.png)](https://salt.bountysource.com/teams/jtapplecalendar)
 
 **Bitcoin Address**: 19Nqp1pR1pGw428Cff456gY4GxTCkUqeKu
+**Etherium Address**: 0x44a8135bfe10a624205a7d3953975bc086a4265b
 

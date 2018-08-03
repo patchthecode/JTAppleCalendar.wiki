@@ -25,3 +25,6 @@ https://github.com/patchthecode/JTAppleCalendar/issues/581
 
 1. Space at atop or scrollview bouncing - https://patchthecode.github.io/CommonProblems/
 2. selection problems - did you cellState.isSelected?
+
+### date boundary
+https://github.com/patchthecode/JTAppleCalendar/issues/365

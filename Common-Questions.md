@@ -28,3 +28,6 @@ https://github.com/patchthecode/JTAppleCalendar/issues/581
 
 ### date boundary
 https://github.com/patchthecode/JTAppleCalendar/issues/365
+
+### wrong selected date
+https://github.com/patchthecode/JTAppleCalendar/issues/252

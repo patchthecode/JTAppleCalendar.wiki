@@ -14,6 +14,10 @@ Then do a:
 pod update
 ```
 
+Then, go to your XCode project, then do a `CMD + SHIFT + K` (clean your project).
+You need to do this step because I have noticed that XCode sometimes keep the old build when testing master branch.
+Now re-build your app and test. 
+
 You can switch back to what you had before once you're done. Nothing on your project will be affected (Unless you actually made changes to the JTAppleCalendar internal library code itself. If you did that, it will be reset)
 
 

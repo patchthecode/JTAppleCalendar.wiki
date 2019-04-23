@@ -1,4 +1,4 @@
-### Common questions can now be found [on this link](https://patchthecode.com/)
+### Common questions can now be found on [patchthecode.com](https://patchthecode.com/)
 
 ### How do I test my project with your latest code to see if a bug is fixed there?
 

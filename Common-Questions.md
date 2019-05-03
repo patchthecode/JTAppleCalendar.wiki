@@ -22,14 +22,6 @@ You can switch back to what you had before once you're done. Nothing on your pro
 
 
 
-### Week view calendar?
-https://github.com/patchthecode/JTAppleCalendar/issues/581
-
-
-
-1. Space at atop or scrollview bouncing - https://patchthecode.github.io/CommonProblems/
-2. selection problems - did you cellState.isSelected?
-
 ### date boundary
 https://github.com/patchthecode/JTAppleCalendar/issues/365
 

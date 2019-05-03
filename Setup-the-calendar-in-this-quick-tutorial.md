@@ -1,1 +1,1 @@
-## Tutorial can now be found [on this link](https://patchthecode.github.io/)
+## Tutorial can now be found on [https://www.PatchTheCode.com](https://patchthecode.com/)

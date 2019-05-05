@@ -1,1 +1,0 @@
-## Tutorial can now be found on [https://www.PatchTheCode.com](https://patchthecode.com/)

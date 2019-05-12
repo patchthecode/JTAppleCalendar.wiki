@@ -9,24 +9,25 @@
 
 2. [Build calendar from scratch](https://patchthecode.com/calendar-from-scratch/)
 
-**Common elements of every calendar**.
+3. +- **Common elements of every calendar**.
 
-   1. [Configuring inDates/monthDates/outDates](https://patchthecode.com/designing-the-calendar/)
+   + [Configuring inDates/monthDates/outDates](https://patchthecode.com/designing-the-calendar/)
 
-   2. [Regular selection](https://patchthecode.com/regular-selection/)
+   + [Regular selection](https://patchthecode.com/regular-selection/)
 
-   3. Start the calendar at any date (in progress - ETA 1day)
+   + Start the calendar at any date (in progress - ETA 1day)
 
-   4. [Handle device rotation](https://patchthecode.com/handling-device-rotation/)
+   + [Handle device rotation](https://patchthecode.com/handling-device-rotation/)
 
-3. [Scrolling modes](https://patchthecode.com/scrolling-modes)
 
-4. [Switch between month-view and week-view](https://patchthecode.com/week-view-month-view/)
+4. [Scrolling modes](https://patchthecode.com/scrolling-modes)
 
-5. [Headers](https://patchthecode.com/headers)
+5. [Switch between month-view and week-view](https://patchthecode.com/week-view-month-view/)
 
-6. Range selection styles (in progress - ETA 2days)
+6. [Headers](https://patchthecode.com/headers)
 
-7. [Events and loading information from a server](https://patchthecode.com/adding-events/)
+7. Range selection styles (in progress - ETA 2days)
 
-8. [How to add a week number column](http://patchthecode.com/jtapplecalendar-home/implementing-week-numbers/)
+8. [Events and loading information from a server](https://patchthecode.com/adding-events/)
+
+9. [How to add a week number column](http://patchthecode.com/jtapplecalendar-home/implementing-week-numbers/)

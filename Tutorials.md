@@ -1,3 +1,10 @@
+
+
+**Note**: At the bottom of each tutorial, there should be sample code to download.
+***
+
+
+
 [Installation](https://patchthecode.com/jtapplecalendar-home/installation/)
 
 [Build calendar from scratch](https://patchthecode.com/calendar-from-scratch/)

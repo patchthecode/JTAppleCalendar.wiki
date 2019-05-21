@@ -26,7 +26,7 @@
 
 6. [Headers](https://patchthecode.com/headers)
 
-7. Range selection styles (in progress - ETA 2days)
+7. [Range selection styles](https://patchthecode.com/jtapplecalendar-home/ranged-selection/)
 
 8. [Events and loading information from a server](https://patchthecode.com/adding-events/)
 

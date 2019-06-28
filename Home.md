@@ -20,7 +20,6 @@
 
    + [Handle device rotation](https://patchthecode.com/handling-device-rotation/)
 
-
 4. [Scrolling modes](https://patchthecode.com/scrolling-modes)
 
 5. [Switch between month-view and week-view](https://patchthecode.com/week-view-month-view/)
@@ -32,3 +31,6 @@
 8. [Events and loading information from a server](https://patchthecode.com/adding-events/)
 
 9. [How to add a week number column](http://patchthecode.com/jtapplecalendar-home/implementing-week-numbers/)
+
+
+Want to support this project? Also love crypto-currency? Then sign up on Binance.com today. By doing so, with the link, I get referral points. Thank you for your support.

@@ -1,4 +1,4 @@
-# [Trying Version 8.0.0? >>Click here<< for breaking changes](https://github.com/patchthecode/JTAppleCalendar/wiki/8.0.0-MIGRATION-GUIDE)
+# [Trying Version 8.0.0? >>Click here<< for breaking changes](https://patchthecode.com/jtapplecalendar-version-8-0-0-migration-guide/)
 
 ## The Below tutorials relate to version 7.1.7
 **Note**: At the bottom of each tutorial, there should be sample code to download.

@@ -1,8 +1,6 @@
 # [Trying Version 8.0.0? >>Click here<< for breaking changes](https://github.com/patchthecode/JTAppleCalendar/wiki/8.0.0-MIGRATION-GUIDE)
 
-Want to support this project? Also love crypto-currency?
-Then sign up on [Binance.com](https://www.binance.com/?ref=12376871) today. By doing so, with the link, I get referral points. Thank you for your support. Now, to the tutorial!
-
+## The Below tutorials relate to version 7.1.7
 **Note**: At the bottom of each tutorial, there should be sample code to download.
 ***
 
@@ -32,3 +30,6 @@ Then sign up on [Binance.com](https://www.binance.com/?ref=12376871) today. By d
 8. [Events and loading information from a server](https://patchthecode.com/adding-events/)
 
 9. [How to add a week number column](http://patchthecode.com/jtapplecalendar-home/implementing-week-numbers/)
+
+Want to support this project? Also love crypto-currency?
+Then sign up on [Binance.com](https://www.binance.com/?ref=12376871) today. By doing so, with the link, I get referral points. Thank you for your support. 

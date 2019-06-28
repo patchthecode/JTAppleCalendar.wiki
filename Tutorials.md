@@ -1,4 +1,4 @@
-[Version 8.0.0 BREAKING CHANGES]
+# [Version 8.0.0 BREAKING CHANGES](https://github.com/patchthecode/JTAppleCalendar/wiki/8.0.0-MIGRATION-GUIDE)
 
 Want to support this project? Also love crypto-currency?
 Then sign up on [Binance.com](https://www.binance.com/?ref=12376871) today. By doing so, with the link, I get referral points. Thank you for your support. Now, to the tutorial!

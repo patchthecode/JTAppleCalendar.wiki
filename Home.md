@@ -1,4 +1,4 @@
-
+# [Trying Version 8.0.0? >>Click here<< for breaking changes](https://patchthecode.com/jtapplecalendar-version-8-0-0-migration-guide/)
 # Tutorials and Examples for JTAppleCalendar. Swift iOS Calendar.
 
 **Note**: At the bottom of each tutorial, there should be sample code to download.

@@ -1,10 +1,10 @@
+[Version 8.0.0 BREAKING CHANGES]
+
 Want to support this project? Also love crypto-currency?
 Then sign up on [Binance.com](https://www.binance.com/?ref=12376871) today. By doing so, with the link, I get referral points. Thank you for your support. Now, to the tutorial!
 
 **Note**: At the bottom of each tutorial, there should be sample code to download.
 ***
-
-
 
 1. [Installation](https://patchthecode.com/jtapplecalendar-home/installation/)
 

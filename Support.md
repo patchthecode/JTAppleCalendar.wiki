@@ -6,4 +6,6 @@ Thank you for your support. I really appreciate it!
 
 <a href="https://opencollective.com/JTAppleCalendar#backers" target="_blank"><img src="https://opencollective.com/JTAppleCalendar/backers.svg?width=890"></a>
 
+Want to another way support this project? Also love crypto-currency? Then sign up on Binance.com today. By doing so, with the link, I get referral points. Thank you for your support.
+
 

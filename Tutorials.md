@@ -1,4 +1,4 @@
-# [Trying Version 8.0.0? >>Click here<< for breaking changes](https://patchthecode.com/jtapplecalendar-version-8-0-0-migration-guide/). It should be fully stable by XCode 11 full release.
+# [Trying Version 8.0.0? >>Click here<< for breaking changes](https://patchthecode.com/jtapplecalendar-version-8-0-0-migration-guide/). It should be fully ready by XCode 11 full release.
 
 ## The Below tutorials relate to version 7.1.7
 **Note**: At the bottom of each tutorial, there should be sample code to download.
